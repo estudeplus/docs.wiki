@@ -6,6 +6,8 @@
 | Diego Resende  | diegowdrl@gmail.com  | [wdresende](github.com/wdresende)|
 | Bruno Rodrigues Santos  | bruesmanbruesman@hotmail.com  | [BRZangado](github.com/BRZangado) |
 | Emanoel Belchior  | belchior.emanoel@gmail.com  | [Nukdown](github.com/nukdown)  |
+| João Victor Lustosa Braz  | joaovictor-fza@hotmail.com  | [ritzare](https://github.com/ritzare) |
+
 |   |   |   |
 |   |   |   |
 |   |   |   |
