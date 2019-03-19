@@ -4,7 +4,7 @@
 |Matheus Batista|matheusbattista@hotmail.com|[matheusbsilva](github.com/matheusbsilva)|
 |Victor Gomide|victoragomide@gmail.com|[victoralvesgomide](github.com/victoralvesgomide)|
 | Diego Resende  | diegowdrl@gmail.com  | [wdresende](github.com/wdresende)|
-|   |   |   |
+| Bruno Rodrigues Santos  | bruesmanbruesman@hotmail.com  | [BRZangado](github.com/BRZangado) |
 |   |   |   |
 |   |   |   |
 |   |   |   |
