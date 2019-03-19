@@ -5,7 +5,7 @@
 |Victor Gomide|victoragomide@gmail.com|[victoralvesgomide](github.com/victoralvesgomide)|
 | Diego Resende  | diegowdrl@gmail.com  | [wdresende](github.com/wdresende)|
 | Bruno Rodrigues Santos  | bruesmanbruesman@hotmail.com  | [BRZangado](github.com/BRZangado) |
-|   |   |   |
+| Emanoel Belchior  | belchior.emanoel@gmail.com  | [Nukdown](github.com/nukdown)  |
 |   |   |   |
 |   |   |   |
 |   |   |   |
