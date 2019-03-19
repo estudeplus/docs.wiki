@@ -4,5 +4,5 @@ As ideias levantadas a seguir são em relação ao Brainstorm inicial feito pelo
 |----|--------|-----|
 ||Framework para realizar ETL(extract, transform and load) de dados||
 |18/03/2019|Ferramenta pra auxiliar os professores a avaliar os alunos||
-|18/03/2019|App de monitorias/grupos de estudo||
+|18/03/2019|App de monitorias/grupos de estudo|Bruno Rodrigues|
 |19/03/2019|Airbnb para repúblicas de estudantes no DF|Diego Resende|
