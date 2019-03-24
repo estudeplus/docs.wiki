@@ -1,4 +1,6 @@
-**Dinâmica e Seminário I**
+##### [Home](https://github.com/desenho-2019-1/vamosdesenhar/wiki)
+##### Dinâmica e Seminário I
+- [Brainstorm](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Brainstorm-inicial)
 - [Rich Picture]()
 - [5W2H]()
 
