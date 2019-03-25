@@ -8,3 +8,4 @@
 | Emanoel Belchior  | belchior.emanoel@gmail.com  | [Nukdown](github.com/nukdown)  |
 | João Victor Lustosa Braz  | joaovictor-fza@hotmail.com  | [ritzare](https://github.com/ritzare) |
 | Érico Maximiano Bandeira  | ericobandeira@hotmail.com  | [ritzare](https://github.com/ericgod24) |
+| Lucas Midlhey Cardoso Naves  | lucasmidlhey@hotmail.com  | [lucasmidlhey](https://github.com/lucasmidlhey)  |
