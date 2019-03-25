@@ -16,4 +16,4 @@ Mapa mental é uma ferramenta que visa proporcionar entendimento e assimilação
 ![](https://i.imgur.com/J6dfmsW.jpg)
 
 ## Diagrama de sequencia
-![](https://imgur.com/22xISTU)
+![](https://i.imgur.com/22xISTU.png)
