@@ -2,7 +2,7 @@
 ##### Dinâmica e Seminário I
 - [Brainstorm](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Brainstorm)
 - [Rich Picture](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Rich-Picture)
-- [Causa e efeito]()
+- [Diagrama Causa e efeito](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Diagrama-de-Causa-e-Efeito)
 - [5W2H]()
 
 ##### Dinâmica e Seminário II
