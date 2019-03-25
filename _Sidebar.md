@@ -1,6 +1,6 @@
 ##### [Home](https://github.com/desenho-2019-1/vamosdesenhar/wiki)
 ##### Dinâmica e Seminário I
-- [Brainstorm](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Brainstorm-inicial)
+- [Brainstorm](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Brainstorm)
 - [Rich Picture](https://github.com/desenho-2019-1/vamosdesenhar/wiki/Rich-Picture)
 - [Causa e efeito]()
 - [5W2H]()
