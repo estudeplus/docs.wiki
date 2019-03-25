@@ -15,4 +15,4 @@ RichPictures são representações pictóricas de sistemas ambientais ou sociais
 
 # Foco no Professor
 
-![](https://imgur.com/a/IWHbHrC)
+![](https://imgur.com/ysCnKKp)
