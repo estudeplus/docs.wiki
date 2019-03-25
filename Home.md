@@ -11,3 +11,5 @@
 | Érico Maximiano Bandeira  | ericobandeira@hotmail.com  | [ericGOD24](https://github.com/ericgod24) |
 | Lucas Midlhey Cardoso Naves  | lucasmidlhey@hotmail.com  | [lucasmidlhey](https://github.com/lucasmidlhey)  |
 | Max Henrique Barbosa  | maxhb.df@gmail.com  | [Maxlobo](https://github.com/Maxlobo)  |
+| João Vitor de Moura Rosa Silva  | joaovitordmrosa@hotmail.com  | [hiluluk](https://github.com/hiluluk)  |
+
