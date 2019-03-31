@@ -24,6 +24,7 @@ _Versão 1.0 por Érico Bandeira em 24/03/2019._
 ### Foco no Professor
 
 _Versão 1.0 por Lucas Midlhey em 24/03/2019._
+
 ![](images/rich_picture_professor.jpeg)
 
 ### Foco no Visitante
