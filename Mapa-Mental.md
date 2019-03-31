@@ -1,19 +1,21 @@
-# Histórico de edição
-|Data|Versão|Alteração|Autor|
-|----|--------|-----|----------|
-|24/03/2019|0.1|Criação do documento|João Victor|
+## Contextualização
 
-#  Contextualização
-Mapa mental é uma ferramenta que visa proporcionar entendimento e assimilação de conteúdos de maneira simples e eficaz.
+Um mapa mental é uma ferramenta utilizada para organizar, memorizar ou analisar um conteúdo em específico.
 
+Sua estrutura foi pensada especialmente para facilitar o aprendizado e administração da informação. Hoje, ele é também muito utilizado para ajudar nos processos de tomada de decisão.
 
-## Mapa Mental - "Preocupação do monitor em relação ás monitorias"
-![](https://i.imgur.com/6p7AX1i.jpg)
+Desenvolvido pelo britânico Tony Buzan, o método tem como maior diferencial o fato de organizar as informações de maneira harmônica com os processos cognitivos.
 
+Isso significa que o mapa mental dispõe o conteúdo da mesma maneira que ele é entendido pelo nosso cérebro, fortalecendo as sinapses neurais. Ou seja, é muito mais fácil memorizar e compreender dessa forma.
 
+Para isso, a ferramenta conta com vários recursos: cores, símbolos e, principalmente, sua estrutura baseada em ramificações. Associando uma informação à outras, podemos recordá-las com mais facilidade.
 
-## Mapa Mental - "Preocupação do aluno em relação ás monitorias"
-![](https://i.imgur.com/J6dfmsW.jpg)
+## Preocupações do Monitor
 
-## Diagrama de sequencia
-![](https://i.imgur.com/22xISTU.png)
+_Versão 1.0 por João Victor Lustosa em 24/03/2019._
+![](images/mapa_mental_monitor.jpeg)
+
+## Preocupações do Aluno
+
+_Versão 1.0 por João Victor Lustosa em 24/03/2019._
+![](images/mapa_mental_aluno.jpeg)

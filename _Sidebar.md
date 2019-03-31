@@ -1,10 +1,10 @@
 ##### [Home](https://github.com/desenho-2019-1/estudeplus/wiki)
 
 ##### Dinâmica e Seminário I
-- [Brainstorming](hhttps://github.com/desenho-2019-1/estudeplus/wiki/Brainstorming)
+- [Brainstorming](https://github.com/desenho-2019-1/estudeplus/wiki/Brainstorming)
 - [Rich Picture](https://github.com/desenho-2019-1/estudeplus/wiki/Rich-Picture)
 - [Diagrama Causa e Efeito](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-Causa-e-Efeito)
-- [Diagrama de Sequência](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-Causa-e-Efeito)
+- [Diagrama de Sequência](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-Sequência)
 - [5W2H](https://github.com/desenho-2019-1/estudeplus/wiki/5W2H)
 - [Mapa Mental](https://github.com/desenho-2019-1/estudeplus/wiki/Mapa-Mental)
 
