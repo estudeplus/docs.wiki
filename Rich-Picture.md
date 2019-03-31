@@ -1,22 +1,27 @@
-# Contextualização
-RichPictures são representações pictóricas de sistemas ambientais ou sociais. Eles podem ajudar a organizar situações complexas e identificar os problemas subjacentes, incluindo todos os elementos relevantes e os stakeholders de um sistema. É um modelo informal, de simples entendimento e sua intenção é que seja construído colaborativamente com o cliente. Para realizar a construção dos Rich Pictures o grupo dividiu o projeto em diferentes áreas.
+## Contextualização
 
-# Foco no processo de registro
+RichPictures são representações pictóricas de sistemas ambientais ou sociais. Eles podem ajudar a organizar situações complexas e identificar os problemas subjacentes, incluindo todos os elementos relevantes e os stakeholders de um sistema. É um modelo informal, de simples entendimento e sua intenção é que seja construído colaborativamente com o cliente.
 
-![](https://i.imgur.com/kYg3QOf.png)
+## Definição do Escopo
 
-# Foco no monitor
+Após o [Brainstorming](hhttps://github.com/desenho-2019-1/estudeplus/wiki/Brainstorming), separamos o tema escolhido em subtemas, de modo que os membros do grupo poderiam escolher um e formular um Rich Picture em cima dele:
 
-![](https://i.imgur.com/094iTP3.png)
+### Foco no processo de registro
 
-# Foco na monitoria
+![](images/rich_picture_registro.png)
 
-![](https://imgur.com/RGR13UE.png)
+### Foco no monitor
 
-# Foco no Professor
+![](images/rich_picture_monitor.png)
 
-![](https://imgur.com/ysCnKKp.png)
+### Foco na monitoria
 
-# Foco no Visitante
+![](images/rich_picture_monitoria.jpeg)
 
-![](https://imgur.com/zoq0ake.png)
+### Foco no Professor
+
+![](images/rich_picture_professor.jpeg)
+
+### Foco no Visitante
+
+![](images/rich_picture_visitante.jpeg)
