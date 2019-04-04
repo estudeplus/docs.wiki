@@ -10,6 +10,7 @@
 
 ##### Dinâmica e Seminário II
 - [Abordagem](https://github.com/desenho-2019-1/estudeplus/wiki/Abordagem)
+- [Politica de issues](https://github.com/desenho-2019-1/estudeplus/wiki/Politica-de-issues)
 
 ##### Dinâmica e Seminário III
 ##### Dinâmica e Seminário IV
