@@ -9,6 +9,8 @@
 - [Mapa Mental](https://github.com/desenho-2019-1/estudeplus/wiki/Mapa-Mental)
 
 ##### Dinâmica e Seminário II
+- [Abordagem](https://github.com/desenho-2019-1/estudeplus/wiki/Abordagem)
+
 ##### Dinâmica e Seminário III
 ##### Dinâmica e Seminário IV
 ##### Dinâmica e Seminário V
