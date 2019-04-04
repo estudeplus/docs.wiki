@@ -51,3 +51,11 @@ feat#25/jwt_authentication
 
 fix#14/webhook_payload
 ```
+
+# Referências
+
+- A successful Git branching model. Vincent Driessen. Disponível em: <https://nvie.com/posts/a-successful-git-branching-model/>. Acessado em: 4 de abril de 2019.
+
+- FeatureBranch. Martin Fowler. Disponível em: <https://martinfowler.com/bliki/FeatureBranch.html>. Acessado em: 4 de abril de 2019.
+
+- Git Feature Branch Workflow. Atlassian. Disponível em: <https://br.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow>. Acessado em: 4 de abril de 2019.
