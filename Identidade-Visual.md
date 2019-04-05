@@ -6,5 +6,5 @@ Como o público alvo da aplicação Estude+ são os alunos da Universidade de Br
 
 ## Logo
 
-![](https://ibb.co/yWfKY5k)
+<a href="https://ibb.co/yWfKY5k"><img src="https://i.ibb.co/nzg4nf1/logoestudomais.png" alt="logoestudomais" border="0"></a>
 
