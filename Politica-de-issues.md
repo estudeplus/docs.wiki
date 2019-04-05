@@ -27,3 +27,8 @@ Boas praticas para o corpo da issue:
 - Criar checklist de atividades
 - Descrição detalhada do problema a ser resolvido
 - Como reproduzir o bug/erro
+
+# 2 - Classificando
+
+## 2.1 Labels
+As labels servem basicamente para classificar as issues de uma maneira simples, iterativa. Elas facilitam a identificação do tipo de issue, qual a proposta dela
