@@ -13,6 +13,7 @@
 ##### Dinâmica e Seminário II
 - [Abordagem](https://github.com/desenho-2019-1/estudeplus/wiki/Abordagem)
 - [Metodologia](https://github.com/desenho-2019-1/estudeplus/wiki/Metodologia)
+  - [Modelagem da metodologia](https://github.com/desenho-2019-1/estudeplus/wiki/Modelagem-da-metodologia)
 - [Politica de issues](https://github.com/desenho-2019-1/estudeplus/wiki/Politica-de-issues)
 - [Política de branches](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Branches)
 - [Política de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits)
