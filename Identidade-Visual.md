@@ -1,4 +1,4 @@
-# Identidade Visual do app Estude +
+# Identidade Visual Estude +
 
 ## A idéia
 
