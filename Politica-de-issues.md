@@ -25,4 +25,4 @@ Exemplo:
 No corpo da issue deve-se especificar melhor como é possivel resolver a issue ou quais são especificamente os problemas  encontrados motivo pelo qual a issue foi criada.
 Boas praticas para o corpo da issue:
 - Criar checklist de atividades
-- Descrição 
+- Descrição detalhada do problema a ser resolvido
