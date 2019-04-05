@@ -12,12 +12,12 @@
 
 ##### Dinâmica e Seminário II
 - [Abordagem](https://github.com/desenho-2019-1/estudeplus/wiki/Abordagem)
+- [Metodologia](https://github.com/desenho-2019-1/estudeplus/wiki/Metodologia)
 - [Politica de issues](https://github.com/desenho-2019-1/estudeplus/wiki/Politica-de-issues)
 - [Política de branches](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Branches)
 - [Política de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits)
 - [Como contribuir](https://github.com/desenho-2019-1/estudeplus/blob/master/CONTRIBUTING.md)
 - [Identidade Visual](https://github.com/desenho-2019-1/estudeplus/wiki/Identidade-Visual)
-- [Artefatos](https://github.com/desenho-2019-1/estudeplus/wiki/Artefatos)
 
 ##### Dinâmica e Seminário III
 ##### Dinâmica e Seminário IV
