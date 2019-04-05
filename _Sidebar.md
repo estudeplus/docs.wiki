@@ -17,6 +17,7 @@
 - [Política de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits)
 - [Como contribuir](https://github.com/desenho-2019-1/estudeplus/blob/master/CONTRIBUTING.md)
 - [Identidade Visual](https://github.com/desenho-2019-1/estudeplus/wiki/Identidade-Visual)
+- [Artefatos](https://github.com/desenho-2019-1/estudeplus/wiki/Artefatos)
 
 ##### Dinâmica e Seminário III
 ##### Dinâmica e Seminário IV
