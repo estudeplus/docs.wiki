@@ -26,3 +26,4 @@ No corpo da issue deve-se especificar melhor como é possivel resolver a issue o
 Boas praticas para o corpo da issue:
 - Criar checklist de atividades
 - Descrição detalhada do problema a ser resolvido
+- Como reproduzir o bug/erro
