@@ -14,6 +14,7 @@
 - [Política de branches](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Branches)
 - [Política de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits)
 - [Como contribuir](https://github.com/desenho-2019-1/estudeplus/blob/master/CONTRIBUTING.md)
+- [Identidade Visual](https://github.com/desenho-2019-1/estudeplus/wiki/Identidade-Visual)
 
 ##### Dinâmica e Seminário III
 ##### Dinâmica e Seminário IV
