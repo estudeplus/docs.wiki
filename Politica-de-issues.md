@@ -31,4 +31,23 @@ Boas praticas para o corpo da issue:
 # 2 - Classificando
 
 ## 2.1 Labels
-As labels servem basicamente para classificar as issues de uma maneira simples, iterativa. Elas facilitam a identificação do tipo de issue, qual a proposta dela
+As labels servem para classificar as issues de uma maneira simples, iterativa. Elas facilitam a identificação do tipo de issue. Cada label terá um prefixo indicador, que representa a resposta das seguintes perguntas em relação a issue:
+### Prefixo 1 - Qual o tipo de incremento?
+- Nova feature (New feature)
+- Divida tecnica (Debt)
+- Documentação (Documentation)
+
+### Prefixo 2 - Qual o conhecimento de tecnologia necessário para resolver a issue?
+- Python/Django
+- CSS/HTML
+- UML
+
+### Prefixo 3 - Qual a dificuldade da issue?
+- Facil (Easy)
+- Médio (Medium)
+- Dificil (Hard)
+
+Cores distintas também serão usadas nas labels para facilitar a identificação
+
+# 3 - Atualizando/Acompanhamento
+A cada commit ou documento incrementado a uma issue, está issue deve ser notificada para facilitar a rastreabilidade do desenvolvimento. Para commits vide [Politica de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits), para documentos na Wiki use o corpo de comentarios da issue ou o check no checklist.
