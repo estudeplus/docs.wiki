@@ -67,7 +67,7 @@ Esse artefato contém a definição da visão das partes interessadas do produto
 ## Lista de riscos(Iniciação)
 Esse artefato é uma lista de riscos conhecidos e abertos ao projeto, classificados em ordem de importância e associados a ações específicas de mitigação ou contingência.
 
-## glossário(Iniciação)
+## Glossário(Iniciação)
 Esse artefato define termos importantes usados no projeto. Esses termos são a base para uma colaboração eficaz com as partes interessadas e outros membros da equipe.
 
 ## Caso de uso(Iniciação)
