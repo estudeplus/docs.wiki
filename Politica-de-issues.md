@@ -21,7 +21,7 @@ Exemplo:
 - Corrigir bug do front end
 - Criar uma nova Modelagem de Processos (Bizagi)
 
-## 1.2 Corpo da issue
+## 1.2 - Corpo da issue
 No corpo da issue deve-se especificar melhor como é possivel resolver a issue ou quais são especificamente os problemas  encontrados motivo pelo qual a issue foi criada.
 Boas praticas para o corpo da issue:
 - Criar checklist de atividades
