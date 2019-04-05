@@ -34,18 +34,23 @@ Boas praticas para o corpo da issue:
 As labels servem para classificar as issues de uma maneira simples, iterativa. Elas facilitam a identificação do tipo de issue. Cada label terá um prefixo indicador, que representa a resposta das seguintes perguntas em relação a issue:
 ### Prefixo 1 - Qual o tipo de incremento?
 - Nova feature (New feature)
-- Divida tecnica (Debt)
+- Divida tecnica (Technical debt)
 - Documentação (Documentation)
 
 ### Prefixo 2 - Qual o conhecimento de tecnologia necessário para resolver a issue?
 - Python/Django
 - CSS/HTML
 - UML
+- Metodologia
 
 ### Prefixo 3 - Qual a dificuldade da issue?
 - Facil (Easy)
 - Médio (Medium)
 - Dificil (Hard)
+
+### Prefixo 4 - Prioridade da issue?
+- Baixo (Low priority)
+- Alta (High priority)
 
 Cores distintas também serão usadas nas labels para facilitar a identificação
 
