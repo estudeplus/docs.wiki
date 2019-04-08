@@ -29,6 +29,25 @@ As iterações que o grupo adotou serão as de Sprints definidas como a duraçã
 ## Público alvo e Clientes:
 Tendo em vista que a equipe de desenvolvimento da aplicação é composta por alunos que vivenciam esse cotidiano e fazem parte do conjunto que possui interesse de usufruir da aplicação. Além da visão como desenvolvedores e de alunos, é possível a realização de testes de usabilidade para levantar requisitos que interessam a comunidade de alunos da Universidade facilmente, por estar no mesmo ambiente.
 
+# Gerenciamento de código
+
+Visto que surgirão incrementos de software ao fim de cada **Sprint** é necessário definir um padrão e um conjunto de ferramentas e processos que serão encarregados de manter a qualidade do entregável.
+
+- [Modelagem do sub-processo de desenvolvimento](https://github.com/desenho-2019-1/estudeplus/wiki/Modelagem-da-metodologia#sub-processo-de-desenvolvimento)
+
+## Políticas do repositório
+
+Para manter o padronização do repositório onde será gerido o código foram criados os seguintes artefatos:
+
+- [Como contribuir](https://github.com/desenho-2019-1/estudeplus/blob/master/CONTRIBUTING.md)
+- [Política de branches](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Branches    )
+- [Política de commits](https://github.com/desenho-2019-1/estudeplus/wiki/Pol%C3%ADtica-de-Commits)
+- [Política de issues](https://github.com/desenho-2019-1/estudeplus/wiki/Politica-de-issues)
+
+## Integração e deploy contínuo
+
+Será utilizado o processo de integração e deploy contínuo para assegurar a qualidade do incremente de software a ser entregue ao fim de cada ciclo de desenvolvimento. Foi escolhida a ferramenta [Gitlab CI/CD](https://about.gitlab.com/product/continuous-integration/) para executar o processo de CI e CD de forma automatizada.
+
 # Artefatos
 
 Foram escolhidas 7 artefatos, que serão gerados à medida que o desenvolvimento evolui.
