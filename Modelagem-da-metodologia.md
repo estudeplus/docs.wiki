@@ -1,5 +1,10 @@
 # Visão geral da metodologia
 
+# Modelagem da metodologia
+
+_Versão 1.0 por Érico Bandeira em 13/04/2019._
+![](https://imgur.com/Fgdbttk.png)
+
 # Sub-processo de desenvolvimento
 
 _Versão 2.0 por Matheus Batista em 08/03/2019._
