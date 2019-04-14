@@ -3,7 +3,7 @@
 # Modelagem da metodologia
 
 _Versão 1.0 por Érico Bandeira em 13/04/2019._
-![](https://imgur.com/Fgdbttk.png)
+![](https://imgur.com/PmRkIhK.png)
 
 # Sub-processo de desenvolvimento
 
