@@ -1,0 +1,13 @@
+## Diagrama de pacotes
+
+_Versão 3.1 por Matheus Batista em 14/04/2019._
+![](images/pacotes-v3-1.png)
+
+_Versão 3.0 por Matheus Batista em 14/04/2019._
+![](images/pacotes-v3.png)
+
+_Versão 2.0 por Matheus Batista em 13/04/2019._
+![](images/pacotes-v2.png)
+
+_Versão 1.0 por Matheus Batista em 08/04/2019._
+![](images/pacotes-v1.png)
