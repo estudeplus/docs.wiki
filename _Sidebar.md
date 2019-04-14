@@ -21,6 +21,9 @@
 - [Identidade Visual](https://github.com/desenho-2019-1/estudeplus/wiki/Identidade-Visual)
 
 ##### Dinâmica e Seminário III
+- [Diagrama de pacotes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-pacotes)
+- [Diagrama de componentes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-componentes)
+
 ##### Dinâmica e Seminário IV
 ##### Dinâmica e Seminário V
 ##### Dinâmica e Seminário VI
