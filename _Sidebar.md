@@ -21,10 +21,10 @@
 - [Identidade Visual](https://github.com/desenho-2019-1/estudeplus/wiki/Identidade-Visual)
 
 ##### Dinâmica e Seminário III
+- [Documento de Visão](https://github.com/desenho-2019-1/estudeplus/wiki/Documento-de-Vis%C3%A3o)
 - [Diagrama de pacotes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-pacotes)
 - [Diagrama de componentes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-componentes)
-- [Documento de Visão](https://github.com/desenho-2019-1/estudeplus/wiki/Documento-de-Vis%C3%A3o)
-- [Documento de Visão](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-caso-de-uso)
+- [Diagrama de caso uso](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-caso-de-uso)
 
 ##### Dinâmica e Seminário IV
 ##### Dinâmica e Seminário V
