@@ -17,3 +17,9 @@ _Versão 1.0 por Matheus Batista em 04/03/2019._
 
 _Versão 1.0 por Matheus Batista em 08/03/2019._
 ![](https://i.imgur.com/M2t0AVT.png)
+
+## Processo de Definição de Micro-serviço
+
+_Versão 1.0 por Érico Bandeira em 13/04/2019._
+
+![](https://imgur.com/eBnQW9v.png)
