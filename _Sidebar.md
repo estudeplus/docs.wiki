@@ -25,6 +25,7 @@
 - [Diagrama de pacotes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-pacotes)
 - [Diagrama de componentes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-componentes)
 - [Diagrama de caso de uso](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-caso-de-uso)
+- [Diagrama de classes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-classes)
 
 ##### Dinâmica e Seminário IV
 ##### Dinâmica e Seminário V
