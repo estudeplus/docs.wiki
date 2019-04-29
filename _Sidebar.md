@@ -28,6 +28,7 @@
 - [Diagrama de classes](https://github.com/desenho-2019-1/estudeplus/wiki/Diagrama-de-classes)
 
 ##### Dinâmica e Seminário IV
+- [Diagrama de colaboração](https://github.com/estudeplus/docs/wiki/Diagrama-de-colaboracao)
 ##### Dinâmica e Seminário V
 ##### Dinâmica e Seminário VI
 ##### Iniciativas extras
