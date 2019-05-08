@@ -3,3 +3,9 @@
 _Versão 1.0 por Érico Bandeira em 14/04/2019._
 
 ![](https://imgur.com/B8J8iHJ.png)
+
+## API Gateway
+
+_Versão 1.0 por Matheus Batista em 07/05/2019._
+
+![](images/class_api_gateway-v0.png)
