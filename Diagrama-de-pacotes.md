@@ -1,6 +1,6 @@
 ## Diagrama de pacotes
 
-_Versão 3.5 por Matheus Batista em 14/04/2019._
+_Versão 3.5 por Matheus Batista em 07/05/2019._
 ![](images/pacotes-v3-5.png)
 
 _Versão 3.1 por Matheus Batista em 14/04/2019._
