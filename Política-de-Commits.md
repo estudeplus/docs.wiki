@@ -19,7 +19,7 @@ A anatomia do commit deve seguir o seguinte padrão:
 **Formato**:
 
 ```
-<tipo>#número da issue: assunto
+<tipo>(#número da issue): assunto
 
 <corpo>
 ```
@@ -31,7 +31,7 @@ A anatomia do commit deve seguir o seguinte padrão:
 
 Exemplo:
 
-`feat#35: add route /login`.
+`feat(#35): add route /login`.
 
 Os valores permitidos para o `tipo` são:
 
@@ -51,7 +51,7 @@ Se é necessário contextualizar o commit e explicar o porquê das mudanças, de
 Exemplo:
 
 ```
-refactor#25: change login method to oauth 
+refactor(#25): change login method to oauth 
 
 The previous login method was insecure due a new exploit discovered
 
