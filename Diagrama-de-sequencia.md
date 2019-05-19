@@ -10,3 +10,14 @@ _Versão 1.0 por Matheus Batista em 28/04/2019._
 
 _Versão 0.1 por Matheus Batista em 26/04/2019._
 ![](images/validacao_monitorv1.png)
+
+## API Gateway
+
+_Versão 0.3 por Matheus Batista e Emanoel Belchior em 19/05/2019._
+![](images/sequencia_api_gateway-v2.png)
+
+_Versão 0.2 por Matheus Batista e Emanoel Belchior em 19/05/2019._
+![](images/sequencia_api_gateway-v1.png)
+
+_Versão 0.1 por Matheus Batista e Emanoel Belchior em 19/05/2019._
+![](images/sequencia_api_gateway-v0.png)
