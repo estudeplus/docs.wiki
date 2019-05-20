@@ -6,6 +6,10 @@ _Versão 1.0 por Érico Bandeira em 14/04/2019._
 
 ## API Gateway
 
+_Versão 1.0 por Matheus Batista e Emanoel Belchior em 20/05/2019._
+
+![](images/class_api_gateway-v1.png)
+
 _Versão 0.1 por Matheus Batista em 07/05/2019._
 
 ![](images/class_api_gateway-v0.png)
