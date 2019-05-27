@@ -32,5 +32,5 @@
 - [Diagrama de colaboração](https://github.com/estudeplus/docs/wiki/Diagrama-de-colabora%C3%A7%C3%A3o)
 ##### Dinâmica e Seminário V
 ##### Dinâmica e Seminário VI
-- [Colaboracao](https://github.com/estudeplus/docs/wiki/Colaboracao)
+- [Colaboração](https://github.com/estudeplus/docs/wiki/Colaboracao)
 ##### Iniciativas extras
