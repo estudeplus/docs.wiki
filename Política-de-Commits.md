@@ -37,7 +37,7 @@ Os valores permitidos para o `tipo` são:
 
 * `feat`: nova funcionalidade
 * `style`: formatação geral no código
-* `refactor`: refatoração de código
+* `refact`: refatoração de código
 * `test`: adicionar/refatorar testes
 * `fix`: correções
 * `docs`: relacionado a documentação
