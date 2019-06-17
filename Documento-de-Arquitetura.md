@@ -1,3 +1,22 @@
+## Histórico de Versão
+
+## Sumário
+1. [Introdução]()
+    * [Finalidade]()
+    * [Escopo]()
+    * [Definições, Acrônimos e Abreviações]()
+    * [Referências]()
+    * [Visão Geral]()
+2. [Representação da Arquitetura]()
+3. [Metas e Restrições da Arquitetura]()
+    * [Metas]()
+    * [Restrições]()
+4. [Visão de Casos de Uso]()
+    * [Casos de Uso Significativos para a Arquitetura]()
+5. [Visão Lógica]()
+6. [Visão de Implementação]()
+7. [Visão de Dados]()
+
 ## Introdução
 ### Finalidade
 
@@ -46,12 +65,34 @@ Esses casos de uso são iniciados pelos agentes estudante e monitor. Além disso
 _IMAGEM_
 
 #### Pré Cadastrar
-####
-####
-####
-####
-####
-####
+Esse caso de uso serve para que o sistema avalie se a matrícula informada pelo usuário do sistema é de um estudante ou não.
+
+#### Se Cadastrar
+Esse caso de uso serve para que o usuário se cadastre como estudante da aplicação. Caso seja monitor, este em algum momento (ao sair da lista de monitores), receberá um email para alterar suas permissões na aplicação.
+
+#### Gerenciar Perfil
+Caso de uso onde o usuário da aplicação, independente de ser monitor ou estudante, pode alterar dados sobre o seu perfil, como avatar, nome, email e senha.
+
+#### Efetuar Login
+Através das credenciais utilizadas para se cadastrar o usuário, independente de ser monitor ou estudante, pode entrar na aplicação.
+
+#### Ver Lista de Turmas das Disciplinas
+Esse caso de uso serve para que o usuário, estudante, possa ver as turmas das disciplinas que estão disponíveis no sistema.
+
+#### Se Inscrever em Turma
+Caso de uso atribuída ao estudante, que poderá se inscrever na turma que gostaria de receber notificações sobre monitorias.
+
+#### Gerar Notificações sobre Monitorias
+O sistema vai gerar ao estudante notificações a respeito de criação, edição ou cancelamento de monitorias cujo as quais ele se inscreveu.
+
+#### Criar Evento Monitoria
+Caso de uso em que o usuário monitor poderá criar um evento para a realização de sua monitoria, especificando horário, data, local e assunto.
+
+#### Editar Evento Monitoria
+Caso de uso em que o usuário monitor que criou determinado evento de monitoria possa alterar informações sobre este evento.
+
+#### Cancelar Evento Monitoria
+Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual ele a tenha criado.
 
 ## Visão Lógica
 
