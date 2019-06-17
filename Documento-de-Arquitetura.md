@@ -1,21 +1,21 @@
 ## Histórico de Versão
 
 ## Sumário
-1. [Introdução]()
-    * [Finalidade]()
-    * [Escopo]()
-    * [Definições, Acrônimos e Abreviações]()
-    * [Referências]()
-    * [Visão Geral]()
-2. [Representação da Arquitetura]()
-3. [Metas e Restrições da Arquitetura]()
-    * [Metas]()
-    * [Restrições]()
-4. [Visão de Casos de Uso]()
-    * [Casos de Uso Significativos para a Arquitetura]()
-5. [Visão Lógica]()
-6. [Visão de Implementação]()
-7. [Visão de Dados]()
+1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
+    * [Finalidade](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#finalidade)
+    * [Escopo](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#escopo)
+    * [Definições, Acrônimos e Abreviações](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
+    * [Referências](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#refer%C3%AAncias)
+    * [Visão Geral](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-geral)
+2. [Representação da Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#representa%C3%A7%C3%A3o-da-arquitetura)
+3. [Metas e Restrições da Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#metas-e-restri%C3%A7%C3%B5es-da-arquitetura)
+    * [Metas](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#metas)
+    * [Restrições](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#restri%C3%A7%C3%B5es)
+4. [Visão de Casos de Uso](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-casos-de-uso)
+    * [Casos de Uso Significativos para a Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#casos-de-uso-significativos-para-a-arquitetura)
+5. [Visão Lógica](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-l%C3%B3gica)
+6. [Visão de Implementação](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-implementa%C3%A7%C3%A3o)
+7. [Visão de Dados](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-dados)
 
 ## Introdução
 ### Finalidade
