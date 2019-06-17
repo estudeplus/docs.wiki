@@ -105,6 +105,35 @@ Caso de uso em que o usuário monitor que criou determinado evento de monitoria 
 Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual ele a tenha criado.
 
 ## Visão Lógica
+### Visão geral
+![Diagrama de pacotes](images/pacotesv5.png)
+- Camada de apresentação
+  - A interface foi construida seguindo o padrão orientado a componentes utilizado na tecnologia React. Os componentes são:
+    - Cadastro
+    - Home
+    - Navbar-Perfil
+    - Navbar
+    - PERFIL
+    - Pré-cadastro
+- API Gateway
+  - Gerencimento de autenticação
+  - Proxy HTTP
+  - Gerenciamento de Logs
+![](images/class_api_gateway-v3.png)
+
+- Camada Negocial
+  - Gerencimento de perfil 
+  - Gerencimento de email
+  - Gerencimento de evento de monitoria
+  - Gerencimento de notificações
+  - Gerencimento de disciplinas
+  - Validação de monitor
+  - Transformação de dados
+  
+![Diagrama de classe da extração de dados](https://i.imgur.com/obin2au.png)
+- Camada de dados do processo de monitoria
+  - Um arquivo em formato CSV que consiste nos dados do processo de monitoria coletado durante a inscrição dos monitores 
+
 
 ## Visão de Implementação
 
