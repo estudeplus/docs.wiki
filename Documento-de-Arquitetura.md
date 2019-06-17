@@ -113,7 +113,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
     - Home
     - Navbar-Perfil
     - Navbar
-    - PERFIL
+    - Perfil
     - Pré-cadastro
 - API Gateway
   - Gerencimento de autenticação
