@@ -138,3 +138,6 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 ## Visão de Implementação
 
 ## Visão de Dados
+
+## Visão de implantação
+![](images/deployment-v1.png)
