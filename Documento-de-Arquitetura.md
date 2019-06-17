@@ -72,7 +72,7 @@ Os casos de uso do Estude+ são:
 Esses casos de uso são iniciados pelos agentes estudante e monitor. Além disso, ocorre a interação com agentes externos: Sistema.
 
 ### Casos de Uso Significativos para a Arquitetura
-_IMAGEM_
+![](images/casos_uso_geral.jpg)
 
 #### Pré Cadastrar
 Esse caso de uso serve para que o sistema avalie se a matrícula informada pelo usuário do sistema é de um estudante ou não.
