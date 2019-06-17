@@ -3,12 +3,9 @@
 |Versão|Descrição|Responsáveis|
 |------|---------|-----------|
 |0.1|Criação e formatação do documento|Victor Gomide|
-|0.1|Introdução e Representação da Arquitetura|Victor Gomide|
 |0.1|Metas e Restrições de Arquitetura|Diego Resende|
 |0.1|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
 |0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
-|0.1|Visão de Implementação|João Victor Lustosa|
-|0.1|Visão de Dados|João Vitor Moura|
 |0.1|Visão de Implantação|Matheus Batista|
 
 ## Sumário
@@ -107,7 +104,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 
 ## Visão Lógica
 ### Visão geral
-![Diagrama de pacotes](images/pacotesv5.png)
+![](images/pacotesv5.png)
 - Camada de apresentação
   - A interface foi construida seguindo o padrão orientado a componentes utilizado na tecnologia React. Os componentes são:
     - Cadastro
@@ -135,10 +132,9 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 - Camada de dados do processo de monitoria
   - Um arquivo em formato CSV que consiste nos dados do processo de monitoria coletado durante a inscrição dos monitores 
 
+## Visão de Implantação
+![](images/deployment-v1.png)
 
 ## Visão de Implementação
 
 ## Visão de Dados
-
-## Visão de implantação
-![](images/deployment-v1.png)
