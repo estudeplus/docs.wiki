@@ -1,5 +1,15 @@
 ## Histórico de Versão
 
+|Versão|Descrição|Responsáveis|
+|------|---------|-----------|
+|0.1|Criação e formatação do documento|Victor Gomide|
+|0.1|Introdução e Representação da Arquitetura|Victor Gomide|
+|0.1|Metas e Restrições de Arquitetura|Diego Resende|
+|0.1|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
+|0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
+|0.1|Visão de Implementação|João Victor Lustosa|
+|0.1|Visão de Dados|João Vitor Moura|
+
 ## Sumário
 1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
     * [Finalidade](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#finalidade)
