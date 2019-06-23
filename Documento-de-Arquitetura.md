@@ -136,5 +136,9 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 ![](images/deployment-v1.png)
 
 ## Visão de Implementação
+O software está implantado e sendo executado através de containers que estão alocados em um só servidor. O computador do usuário é qualquer dispositivo capaz de executar um navegador da Web.
+
+Diagrama de implementação
+![](https://i.imgur.com/SUNIxup.png)
 
 ## Visão de Dados
