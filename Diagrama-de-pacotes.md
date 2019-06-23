@@ -1,4 +1,8 @@
 ## Diagrama de pacotes
+
+_Versão 4.5 por Matheus Batista em 23/06/2019._
+![](images/pacotesv5-5.png)
+
 _Versão 4 por Matheus Batista em 16/06/2019._
 ![](images/pacotesv5.png)
 
