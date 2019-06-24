@@ -135,7 +135,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
   - Gerenciamento de Logs
 ![](images/class_api_gateway-v3-5.png)
 
-- Camada de subdomínio
+- Camadas de subdomínio
   - Gerencimento de perfil 
   - Gerencimento de email
   - Gerencimento de evento de monitoria
