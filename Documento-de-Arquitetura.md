@@ -11,7 +11,7 @@
 |0.1|Visão de implantação e padrões arquiteturais|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de implementação|João Victor Lustosa Braz|
 |0.1|Visão de dados|Max Henrique e João Rosa|
-
+|0.1|Diagramas de sequência, componentes|Matheus Batista e Emanoel Belchior|
 
 ## Sumário
 1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
@@ -120,22 +120,35 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 
 ## Visão Lógica
 ### Visão geral
-![](images/pacotesv5-5.png)
-- Camada de apresentação
-  - A interface foi construida seguindo o padrão orientado a componentes utilizado na tecnologia React. Os componentes são:
+
+#### Diagrama de pacotes
+![](images/pacotesv5-5.png)]
+
+#### Diagrama de componentes
+![](images/componentes-v2.png)
+
+### Camada de apresentação
+
+Na camada de apresentação foi utilizada a tecnologia React, que segue uma arquitetura orientada a componentes. Os principais componentes são:
+
     - Cadastro
     - Home
     - Navbar-Perfil
     - Navbar
     - Perfil
     - Pré-cadastro
-- API Gateway
+
+Uma visão mais detalhada sobre sua implementação pode ser encontrada na seção de [Visão de implementação](#Diagrama-de-componentes-da-interface).
+
+### API Gateway
+
+A API gateway é responsável por servir como *entry point* para a interface consumir os serviços que compõem a camada negocial. Esse serviço foi implementado utilizando a tecnologia NodeJS, juntamente com o framework Express. Seus principais componentes são:
   - Gerencimento de autenticação
   - Proxy HTTP
   - Gerenciamento de Logs
-![](images/class_api_gateway-v3-5.png)
+Mais detalhes sobre sua implementação pode ser encontrada na seção [Visão de implementação](#Diagrama-de-classe-da-API-Gateway).
 
-- Camadas de subdomínio
+### Camadas de subdomínio
   - Gerencimento de perfil 
   - Gerencimento de email
   - Gerencimento de evento de monitoria
@@ -144,7 +157,6 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
   - Validação de monitor
   - Transformação de dados
   
-![Diagrama de classe da extração de dados](https://i.imgur.com/obin2au.png)
 - Camada de dados do processo de monitoria
   - Um arquivo em formato CSV que consiste nos dados do processo de monitoria coletado durante a inscrição dos monitores 
 
@@ -203,10 +215,24 @@ Segue o diagrama de implantação de todos os microserviços que compõem a solu
 ## Visão de Implementação
 O software está implantado e sendo executado através de contêineres que estão alocados em um só servidor. O computador do usuário é qualquer dispositivo capaz de executar um navegador da Web.
 
-Diagrama de implementação
+### Diagrama de implementação
 ![](https://i.imgur.com/SUNIxup.png)
 
+### Diagrama de componentes da interface
 ![](https://i.imgur.com/WCynzgc.jpg)
+
+### Diagrama de classe da API Gateway
+![](images/class_api_gateway-v3-5.png)
+
+##  Diagrama de Sequência da API Gateway
+![](images/sequencia_api_gateway-v2.png)
+
+### Diagrama de Sequência da Validação de Monitor
+![](images/validacao_monitorv2.png)
+
+### Diagrama de classe do serviço de Transformação de dados
+![Diagrama de classe da extração de dados](https://i.imgur.com/obin2au.png)
+
 ## Visão de Dados
 Atualmente existem 3 microserviços que possuem seu próprio banco de dados, sendo o de extração e o de perfil o postgresql, e o gerenciamento de autenticação usando o mongo db.
 O gerencimento de perfil armazena os dados proeminentes ao cadastro do aluno, sendo eles: Nome, Email, Matricula we senha.
