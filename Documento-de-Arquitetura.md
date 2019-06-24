@@ -206,6 +206,7 @@ O software está implantado e sendo executado através de contêineres que estã
 Diagrama de implementação
 ![](https://i.imgur.com/SUNIxup.png)
 
+![](https://i.imgur.com/WCynzgc.jpg)
 ## Visão de Dados
 Atualmente existem 3 microserviços que possuem seu próprio banco de dados, sendo o de extração e o de perfil o postgresql, e o gerenciamento de autenticação usando o mongo db.
 O gerencimento de perfil armazena os dados proeminentes ao cadastro do aluno, sendo eles: Nome, Email, Matricula we senha.
