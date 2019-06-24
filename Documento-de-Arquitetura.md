@@ -7,6 +7,7 @@
 |0.2|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
 |0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de Implantação|Matheus Batista|
+|0.1|Introdução e Representação da Arquitetura|Victor Gomide|
 
 ## Sumário
 1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
@@ -14,7 +15,6 @@
     * [Escopo](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#escopo)
     * [Definições, Acrônimos e Abreviações](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
     * [Referências](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#refer%C3%AAncias)
-    * [Visão Geral](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-geral)
 2. [Representação da Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#representa%C3%A7%C3%A3o-da-arquitetura)
 3. [Metas e Restrições da Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#metas-e-restri%C3%A7%C3%B5es-da-arquitetura)
     * [Metas](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#metas)
@@ -22,21 +22,29 @@
 4. [Visão de Casos de Uso](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-casos-de-uso)
     * [Casos de Uso Significativos para a Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#casos-de-uso-significativos-para-a-arquitetura)
 5. [Visão Lógica](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-l%C3%B3gica)
-6. [Visão de Implementação](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-implementa%C3%A7%C3%A3o)
-7. [Visão de Dados](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-dados)
+6. [Visão de Implantação](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura/_edit#vis%C3%A3o-de-implanta%C3%A7%C3%A3o)
+7. [Visão de Implementação](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-implementa%C3%A7%C3%A3o)
+8. [Visão de Dados](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#vis%C3%A3o-de-dados)
 
 ## Introdução
 ### Finalidade
+Este documento busca deixar claras todas as decisões tomadas em relação à arquitetura do sistema, de forma abrangente e por vários pontos de vista.
 
 ### Escopo
+O sistema em questão é o Estude+, aplicação web criada por estudantes da UnB-FGA com o intuito de facilitar a comunicação e organização entre monitores e alunos.
 
 ### Definições, Acrônimos e Abreviações
+* **UnB**: Universidade de Brasília;
+* **FGA**: Campus Gama da UnB;
+* **UML**: Unified Modeling Language, linguagem visual muito utilizada principalmente na área de desenvolvimento de software para modelar sistemas e facilitar o entendimento da equipe e do cliente;
+* **MER**: Modelo Entidade-Relacionamento, modelo geralmente utilizado para representar classes e como se relacionam em um banco de dados;
 
 ### Referências
-
-### Visão Geral
+* CIn - Centro de Informática da UFPE - Exemplo: Documento de Arquitetura de Software. Disponível em: [https://www.cin.ufpe.br/~gta/rup-vc/extend.formal_resources/guidances/examples/resources/sadoc_v1.htm](https://www.cin.ufpe.br/~gta/rup-vc/extend.formal_resources/guidances/examples/resources/sadoc_v1.htm). Acesso em: 24 de junho de 2019.
+* GitHub - EPS/MDS - Kalkuli - Documento de Arquitetura. Disponível em: [https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o](https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o). Acesso em: 24 de junho de 2019.
 
 ## Representação da Arquitetura
+Este documento apresenta a arquitetura como uma série de visualizações: visão de casos de uso, visão lógica, visão de implantação, visão de implementação e visão de dados. Elas são visualizações em um modelo UML e, no caso da visão de dados, em um modelo MER.
 
 ## Metas e Restrições da Arquitetura
 ### Metas
