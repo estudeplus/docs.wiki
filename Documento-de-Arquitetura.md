@@ -104,7 +104,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 
 ## Visão Lógica
 ### Visão geral
-![](images/pacotesv5.png)
+![](images/pacotesv5-5.png)
 - Camada de apresentação
   - A interface foi construida seguindo o padrão orientado a componentes utilizado na tecnologia React. Os componentes são:
     - Cadastro
