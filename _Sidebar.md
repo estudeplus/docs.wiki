@@ -34,5 +34,7 @@
 - [Implementação do Mediator e Command](https://github.com/estudeplus/seminario_v)
 - [Colaboração](https://github.com/estudeplus/docs/wiki/Colaboracao)
 ##### Dinâmica e Seminário VI
+
+- [Diagrama de Implantação](https://github.com/estudeplus/docs/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 - [Documento de Arquitetura](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura)
 ##### Iniciativas extras
