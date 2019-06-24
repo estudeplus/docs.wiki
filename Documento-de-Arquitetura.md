@@ -10,6 +10,7 @@
 |0.1|Introdução e Representação da Arquitetura|Victor Gomide|
 |0.1|Visão de implantação e padrões arquiteturais|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de implementação|João Victor Lustosa Braz|
+|0.1|Visão de dados|Max Henrique e João Rosa|
 
 
 ## Sumário
@@ -200,9 +201,12 @@ Segue o diagrama de implantação de todos os microserviços que compõem a solu
 ![](images/deployment-v1-5.png)
 
 ## Visão de Implementação
-O software está implantado e sendo executado através de containers que estão alocados em um só servidor. O computador do usuário é qualquer dispositivo capaz de executar um navegador da Web.
+O software está implantado e sendo executado através de contêineres que estão alocados em um só servidor. O computador do usuário é qualquer dispositivo capaz de executar um navegador da Web.
 
 Diagrama de implementação
 ![](https://i.imgur.com/SUNIxup.png)
 
 ## Visão de Dados
+Atualmente existem 3 microserviços que possuem seu próprio banco de dados, sendo o de extração e o de perfil o postgresql, e o gerenciamento de autenticação usando o mongo db.
+O gerencimento de perfil armazena os dados proeminentes ao cadastro do aluno, sendo eles: Nome, Email, Matricula we senha.
+O serviço de extração de dados armazena dados vindo da relação que existe entre monitor e matérias.
