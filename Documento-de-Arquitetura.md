@@ -9,6 +9,8 @@
 |0.1|Visão de Implantação|Matheus Batista|
 |0.1|Introdução e Representação da Arquitetura|Victor Gomide|
 |0.1|Visão de implantação e padrões arquiteturais|Matheus Batista e Emanoel Belchior|
+|0.1|Visão de implementação|João Victor Lustosa Braz|
+
 
 ## Sumário
 1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
