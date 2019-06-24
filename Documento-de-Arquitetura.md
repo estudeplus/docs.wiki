@@ -75,7 +75,7 @@ Esses casos de uso são iniciados pelos agentes estudante e monitor. Além disso
 #### Pré Cadastrar
 Esse caso de uso serve para que o sistema avalie se a matrícula informada pelo usuário do sistema é de um estudante ou não.
 
-#### Se Cadastrar
+#### Cadastrar Usuário
 Esse caso de uso serve para que o usuário se cadastre como estudante da aplicação. Caso seja monitor, este em algum momento (ao sair da lista de monitores), receberá um email para alterar suas permissões na aplicação.
 
 #### Gerenciar Perfil
