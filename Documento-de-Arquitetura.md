@@ -224,14 +224,17 @@ O software está implantado e sendo executado através de contêineres que estã
 ### Diagrama de classe da API Gateway
 ![](images/class_api_gateway-v3-5.png)
 
-##  Diagrama de Sequência da API Gateway
+### Diagrama de classe do serviço de Transformação de dados
+![Diagrama de classe da extração de dados](https://i.imgur.com/obin2au.png)
+
+###  Diagrama de Sequência da API Gateway
 ![](images/sequencia_api_gateway-v2.png)
 
 ### Diagrama de Sequência da Validação de Monitor
 ![](images/validacao_monitorv2.png)
 
-### Diagrama de classe do serviço de Transformação de dados
-![Diagrama de classe da extração de dados](https://i.imgur.com/obin2au.png)
+### Diagrama de colaboração do Evento de Monitoria
+![Criação de evento Monitoria](https://i.imgur.com/A5NVk99.png)
 
 ## Visão de Dados
 Atualmente existem 3 microserviços que possuem seu próprio banco de dados, sendo o de extração e o de perfil o postgresql, e o gerenciamento de autenticação usando o mongo db.
