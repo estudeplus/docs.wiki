@@ -4,7 +4,7 @@
 |------|---------|-----------|
 |0.1|Criação e formatação do documento|Victor Gomide|
 |0.1|Metas e Restrições de Arquitetura|Diego Resende|
-|0.1|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
+|0.2|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
 |0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de Implantação|Matheus Batista|
 
@@ -70,7 +70,7 @@ Os casos de uso do Estude+ são:
 Esses casos de uso são iniciados pelos agentes estudante e monitor. Além disso, ocorre a interação com agentes externos: Sistema.
 
 ### Casos de Uso Significativos para a Arquitetura
-![](images/casos_uso_geral.jpg)
+![](https://imgur.com/gtqe0Bb)
 
 #### Pré Cadastrar
 Esse caso de uso serve para que o sistema avalie se a matrícula informada pelo usuário do sistema é de um estudante ou não.
