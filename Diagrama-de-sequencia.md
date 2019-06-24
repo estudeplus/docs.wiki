@@ -1,6 +1,7 @@
 ## Diagrama de sequência
 
 ### Gerenciamento de perfil Versão 
+Versão 0.1 por João Victor lustosa Braz em 26/04/2019. 
 ![](https://i.imgur.com/5Y4T8KC.png)
 
 ## Validação de monitor
