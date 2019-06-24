@@ -117,7 +117,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
   - Gerencimento de autenticação
   - Proxy HTTP
   - Gerenciamento de Logs
-![](images/class_api_gateway-v3.png)
+![](images/class_api_gateway-v3-5.png)
 
 - Camada Negocial
   - Gerencimento de perfil 
@@ -133,7 +133,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
   - Um arquivo em formato CSV que consiste nos dados do processo de monitoria coletado durante a inscrição dos monitores 
 
 ## Visão de Implantação
-![](images/deployment-v1.png)
+![](images/deployment-v1-5.png)
 
 ## Visão de Implementação
 O software está implantado e sendo executado através de containers que estão alocados em um só servidor. O computador do usuário é qualquer dispositivo capaz de executar um navegador da Web.
