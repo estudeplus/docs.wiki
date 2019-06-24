@@ -122,7 +122,7 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 ### Visão geral
 
 #### Diagrama de pacotes
-![](images/pacotesv5-5.png)]
+![](images/pacotesv5-5.png)
 
 #### Diagrama de componentes
 ![](images/componentes-v2.png)
