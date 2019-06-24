@@ -43,6 +43,7 @@ O sistema em questão é o Estude+, aplicação web criada por estudantes da UnB
 ### Referências
 * Microservices - Martin Fowler. Disponível em: [https://martinfowler.com/articles/microservices.html](https://martinfowler.com/articles/microservices.html). Acesso em: 23 de junho de 2019.
 * A pattern language for microservices - Chris Richardson. Disponível em: [https://microservices.io/patterns/index.html](https://microservices.io/patterns/index.html). Acesso em: 23 de junho de 2019.
+* Deployment Diagrams Overview - UML Diagrams. Disponível em: [https://www.uml-diagrams.org/deployment-diagrams-overview.html](https://www.uml-diagrams.org/deployment-diagrams-overview.html). Acesso em: 23 de junho de 2019.
 * CIn - Centro de Informática da UFPE - Exemplo: Documento de Arquitetura de Software. Disponível em: [https://www.cin.ufpe.br/~gta/rup-vc/extend.formal_resources/guidances/examples/resources/sadoc_v1.htm](https://www.cin.ufpe.br/~gta/rup-vc/extend.formal_resources/guidances/examples/resources/sadoc_v1.htm). Acesso em: 24 de junho de 2019.
 * GitHub - EPS/MDS - Kalkuli - Documento de Arquitetura. Disponível em: [https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o](https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o). Acesso em: 24 de junho de 2019.
 
