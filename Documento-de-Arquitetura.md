@@ -52,7 +52,7 @@ O sistema em questão é o Estude+, aplicação web criada por estudantes da UnB
 * GitHub - EPS/MDS - Kalkuli - Documento de Arquitetura. Disponível em: [https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o](https://fga-eps-mds.github.io/2018.2-Kalkuli/docs/docArquitetura#4-vis%C3%A3o-de-implementac%C3%A3o). Acesso em: 24 de junho de 2019.
 
 ## Representação da Arquitetura
-Este documento apresenta a arquitetura como uma série de visualizações: visão de casos de uso, visão lógica, visão de implantação, visão de implementação e visão de dados. Elas são visualizações em um modelo UML e, no caso da visão de dados, em um modelo MER.
+Este documento apresenta a arquitetura como uma série de visualizações: visão de casos de uso, visão lógica, visão de implantação, visão de implementação e visão de dados. Elas são visualizações em um modelo UML.
 
 ## Metas e Restrições da Arquitetura
 ### Metas
