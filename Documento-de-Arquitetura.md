@@ -131,12 +131,12 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
 
 Na camada de apresentação foi utilizada a tecnologia React, que segue uma arquitetura orientada a componentes. Os principais componentes são:
 
-    - Cadastro
-    - Home
-    - Navbar-Perfil
-    - Navbar
-    - Perfil
-    - Pré-cadastro
+- Cadastro
+- Home
+- Navbar-Perfil
+- Navbar
+- Perfil
+- Pré-cadastro
 
 Uma visão mais detalhada sobre sua implementação pode ser encontrada na seção de [Visão de implementação](#Diagrama-de-componentes-da-interface).
 
