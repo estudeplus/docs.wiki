@@ -8,6 +8,7 @@
 |0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de Implantação|Matheus Batista|
 |0.1|Introdução e Representação da Arquitetura|Victor Gomide|
+|0.1|Visão de implantação e padrões arquiteturais|Matheus Batista e Emanoel Belchior|
 
 ## Sumário
 1. [Introdução](https://github.com/estudeplus/docs/wiki/Documento-de-Arquitetura#introdu%C3%A7%C3%A3o)
@@ -141,6 +142,55 @@ Caso de uso em que o usuário monitor deseja cancelar alguma monitoria na qual e
   - Um arquivo em formato CSV que consiste nos dados do processo de monitoria coletado durante a inscrição dos monitores 
 
 ## Visão de Implantação
+Para realizar a implantação dos microserviços foi escolhida a estratégia de containers, dado sua habilidade de prover isolamento, controle de alocação de recursos, portabilidade e fluidez no deploy. Para implementar essa arquitetura de container foram utilizadas as ferramentas:
+
+- [Docker](https://www.docker.com/) - para realizar o empacotamento e execução
+- [Kubernetes](https://kubernetes.io/) - para realizar a orquestração
+
+Os microserviços são empacotados utilizando imagens Docker, essas imagens são versionadas no serviço [Dockerhub](https://hub.docker.com/).
+
+### Kubernetes
+
+O Kubernetes foi escolhido por prover um conjunto de ferrametnas que facilita o deploy, integração, configuração, escalonamento e confiabilidade para os serviços. 
+
+O Kubernetes é uma ferramenta responsável por realizar a orquestração de containers bem como oferecer diversos componentes responsáveis por prover um conjunto de padrões arquiteturais.
+
+**Visão geral do Kubernetes**
+![](images/kubernetes.png)
+
+O Kubernetes funciona através da construção de clusters, precisando existir pelo menos um nó *master* e um *slave*.
+
+### Padrões arquiteturais
+
+#### Plataform de deploy de serviço
+A ferramenta Kubernetes implementa o padrão arquitetural: [Plataform de deploy de serviço](https://microservices.io/patterns/deployment/service-deployment-platform.html). Que de acordo com o Chris Richardson, é uma infraestrutura automatizada para deploy de aplicações. Provendo abstração de serviços através de namespaces, além de uma estrutura para oferecer alta confiabilidade(por exemplo *load balance*) para as instância dos serviços.
+
+#### Serviço por container
+Como já citado anteriormente os serviços são empacotados utilizando imagens Docker. A partir disso foi utilizado o componente [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) do Kubernetes para criar uma estrutura de criação de containers, facilitando assim o deploy por demanda dos serviços. Nessa estrutura cada container é responsável por realizar a execução de somente um serviço. O padrão [Serviço por container](https://microservices.io/patterns/deployment/service-per-container.html) é uma especialização do padrão Serviço por Host. 
+
+#### Server-side discovery
+Quando se utiliza o padrão Serviço por container, existe um problema de rotemento para os serviços criados, pois os clientes precisariam conhecer o endereço de IP de cada serviço, e como eles são criados dinâmicamente o problema se agrava. 
+
+Para resolver esse questão de roteamento, foi utilizado o componente [Service](https://kubernetes.io/docs/concepts/services-networking/service/) do Kubernetes que atua como roteador para os containers conectados a ele. Cada Service possui um DNS fixo, onde os clientes que desejam consumir um determinado serviço fazem a requisição para o DNS do Service, e a partir disso o Service vai buscar todos os IPs dos containers registrados nele. Esse padrão é conhecido como [Server-side discovery](https://microservices.io/patterns/server-side-discovery.html).
+
+#### API Gateway
+Quando se trabalha na arquitetura de microserviços os clientes de interface de usuário que consumem esses serviços acabam enfrentando um grande overhead para gerenciar o endereço de todos o serviços que precisam ser consumidos.
+
+Para resolver essa questão foi utilizado o padrão [API Gateway](https://microservices.io/patterns/apigateway.html). Nesse padrão um serviço funciona como *entry point* para todas as requisições realizando um proxy para o serviço de destino. Pode-se observar que a API Gateway funciona como um Mediator a nível de serviço.
+
+#### Database por serviço
+A fim de manter a consistência de dados coerente em cada domínio dos microserviços foi aplicado o padrão [Database por serviço](https://microservices.io/patterns/data/database-per-service.html). Cada microserviço possui uma base de dados própria diminuindo o acoplamento entre os serviços, oferencendo uma maior confiabilidade e capacidade de extensão, pois cada serviço pode utilizar uma tecnologia diferente na camada de persistência.
+
+#### Saga
+Para manter a consistência de dados em uma arquitetura de microservicos onde cada serviço tem seu próprio banco de dado e as transações abrangem varios serviços. Para isso é necessério um mecanismo que garanta a consistência dos dados. A técnica coreografia é uma forma de implementação do [SAGA](https://microservices.io/patterns/data/saga.html) onde após cada transação local ocorre o envio de uma cadeia de eventos que acionam a consistência de dados em outros serviços.
+
+**Implementação do SAGA no Estude+**
+
+![](images/saga-v2.png)
+
+### Diagrama de implantação
+Segue o diagrama de implantação de todos os microserviços que compõem a solução Estude+. É importante observar que a camada `Aplicaton Stack` é composta por todos os componentes apresentados em na [definição da arquitetura do Kubernetes](#Kubernetes). Ou seja cada `Aplication Stack` possui um `Service` para realizar o [Server-side discovery](#Server-side-discovery) e um `Deployment` para garantir o [Serviço por container](#Serviço-por-container).
+
 ![](images/deployment-v1-5.png)
 
 ## Visão de Implementação
