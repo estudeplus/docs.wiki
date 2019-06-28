@@ -4,7 +4,7 @@
 |------|---------|-----------|
 |0.1|Criação e formatação do documento|Victor Gomide|
 |0.1|Metas e Restrições de Arquitetura|Diego Resende|
-|0.2|Visão de Casos de Uso|Max Henrique e Érico Bandeira|
+|0.2|Visão de Casos de Uso|Érico Bandeira e Max Henrique|
 |0.1|Visão Lógica|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de Implantação|Matheus Batista|
 |0.1|Introdução e Representação da Arquitetura|Victor Gomide|
