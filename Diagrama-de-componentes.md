@@ -8,3 +8,7 @@ _Versão 1.5 por Matheus Batista em 07/05/2019._
 
 _Versão 1.0 por Matheus Batista em 14/04/2019._
 ![](images/componentes-v1.png)
+
+_Versão 1.0 por Érco Bandeira e Max Henrique em 24/06/2019._
+#### Diagrama de componentes da interface
+![](https://i.imgur.com/WCynzgc.jpg)
