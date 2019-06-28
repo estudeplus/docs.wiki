@@ -10,7 +10,7 @@
 |0.1|Introdução e Representação da Arquitetura|Victor Gomide|
 |0.1|Visão de implantação e padrões arquiteturais|Matheus Batista e Emanoel Belchior|
 |0.1|Visão de implementação|João Victor Lustosa Braz|
-|0.1|Visão de dados|Érico Bandeira, João Rosa e Max Henrique| 
+|0.2|Visão de dados|Érico Bandeira, João Rosa e Max Henrique| 
 |0.1|Diagramas de sequência, componentes|Matheus Batista e Emanoel Belchior|
 
 ## Sumário
