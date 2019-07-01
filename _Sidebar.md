@@ -33,6 +33,7 @@
 ##### Dinâmica e Seminário V
 - [Implementação do Mediator e Command](https://github.com/estudeplus/seminario_v)
 - [Colaboração](https://github.com/estudeplus/docs/wiki/Colaboracao)
+- [Padrões de Projeto da Interface](https://github.com/estudeplus/docs/wiki/padraoInterface)
 ##### Dinâmica e Seminário VI
 
 - [Diagrama de Implantação](https://github.com/estudeplus/docs/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
