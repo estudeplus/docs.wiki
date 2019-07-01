@@ -7,7 +7,7 @@
 # Sumário
 
 [1. Introdução](https://github.com/estudeplus/docs/wiki/padraoInterface#1-introdu%C3%A7%C3%A3o)<br />
- [1.1 Introdução](https://github.com/estudeplus/docs/wiki/padraoInterface#1-introdu%C3%A7%C3%A3o)<br />
+  [1.1 Finalidade](https://github.com/estudeplus/docs/wiki/padraoInterface#11-finalidade)<br />
 [2. Padrões]()<br />
 
 ## 1. Introdução
