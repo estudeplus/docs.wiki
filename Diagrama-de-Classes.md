@@ -9,7 +9,7 @@ _Versão 1.0 por Érico Bandeira em 14/04/2019._
 
 _Versão 2.0 por Matheus Batista e Emanoel Belchior em 01/07/2019._ 
 
-![]()
+![](image/class_api_gateway-v4.png)
 
 ## API Gateway
 
