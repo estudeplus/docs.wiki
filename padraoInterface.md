@@ -6,8 +6,8 @@
 |  01/07/2019  | 1.0 | Iserção dos padrões no documento | Max Henrique Barbosa |
 # Sumário
 
-[1. Introdução]()<br />
-[2. Padrões]()<br />
+[1. Introdução]<br />
+[2. Padrões]<br />
 
 ## 1. Introdução
 
