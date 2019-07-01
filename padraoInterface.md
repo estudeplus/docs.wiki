@@ -60,22 +60,56 @@ class Navbar extends Component {
 ### 2.2 Render Prop
 <p align="justify">É usado em alguns arquivos gerados pelo próprio React, tem como intenção compartilhar código entre componentes React passando uma prop cujo valor é uma função.</p>
 
-``` eita ```
+``` 
+<Route path="/perfil" exact strict render={
+            ()=>{
+            return (
+            <div>
+              <Navbarperfil/>
+              <Perfil/>
+            </div>
+            )
+            }
+          }/>
+
+```
 
 ### 2.3 Proxy Component
 <p align="justify">Geralmente está atrelado a botões, já que consiste em criar componentes que sejam capazes de redirecionar para outra área da aplicação. Por ser um componente pode ser reaproveitado.</p>
 
-``` eita ```
+```
+<a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+            <ul class="right hide-on-med-and-down">
+                <li><a href="/precadastro">Pré-cadastro</a></li>
+                <li><a href="/login">Login</a></li>
+```
 
 ### 2.4 Style Component
 <p align="justify">O conceito está atrelado a vincular um componente a um estilo próprio, onde seria definido suas características visuais</p>
 
-``` eita ```
+```
+.box1{
+    
+    background: rgb(172, 166, 166);
+    box-shadow: 0px 4px 4px rgba(0.50, 0.50, 0.50, 0.50);
+}
+
+}
+```
 
 ### 2.5 Layout Component
 <p align="justify">Da mesma forma que o Style Component, ele também padroniza componentes a ele vinculado, porém é visto a questão de layout atrelado a ele, como alinhamento, tamanho e posição</p>
 
-``` eita ```
+```
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+```
 
 ### 2.6 Event Switch
 <p align="justify">É utilizado por componentes que manipulam um evento, como executar ações, fazer proxy ou funções. A ideia principal é que não haja a necessidade de ficar repetindo essas ações sempre que há a necessidade de apontar um evento.</p>
@@ -91,4 +125,14 @@ class Navbar extends Component {
 ### 2.6 Controlled Input
 <p align="justify">Ocorre dentro dos formulários da interface, já que evidencia ao usuário o tipo de entrada que é esperada pela aplicação</p>
 
-``` eita ```
+```
+<div class="input-field col s12">
+                <input id="icon_prefix" type="text" class="validate"
+                onChange={this.handlechangeEmail}
+                value={this.state.email}
+                onKeyDown={this.handleKeyDown}
+                required/>
+                <label for="icon_prefix"></label>
+                <label class="active" for="first_name2">e-mail</label>
+              </div>
+```
