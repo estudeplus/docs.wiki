@@ -10,14 +10,14 @@
 - [1.1 Finalidade](https://github.com/estudeplus/docs/wiki/padraoInterface#11-finalidade)<br />
 - [1.2 Referências](https://github.com/estudeplus/docs/wiki/padraoInterface#12-refer%C3%AAncias)
 
-[2. Padrões]()<br />
-- [2.1 Function component]()<br />
-- [2.2 Render Prop]()<br />
-- [2.3 Proxy Component]()<br />
-- [2.4 Style Component]()<br />
-- [2.5 Layout Component]()<br />
-- [2.6 Event Switch]()<br />
-- [2.7 Controlled input]()<br />
+[2. Padrões](https://github.com/estudeplus/docs/wiki/padraoInterface#2-padr%C3%B5es)<br />
+- [2.1 Function component](https://github.com/estudeplus/docs/wiki/padraoInterface#21-function-component)<br />
+- [2.2 Render Prop](https://github.com/estudeplus/docs/wiki/padraoInterface#22-render-prop)<br />
+- [2.3 Proxy Component](https://github.com/estudeplus/docs/wiki/padraoInterface#23-proxy-component)<br />
+- [2.4 Style Component](https://github.com/estudeplus/docs/wiki/padraoInterface#24-style-component)<br />
+- [2.5 Layout Component](https://github.com/estudeplus/docs/wiki/padraoInterface#25-layout-component)<br />
+- [2.6 Event Switch](https://github.com/estudeplus/docs/wiki/padraoInterface#26-event-switch)<br />
+- [2.7 Controlled input](https://github.com/estudeplus/docs/wiki/padraoInterface#26-controlled-input)<br />
 
 ## 1. Introdução
 
