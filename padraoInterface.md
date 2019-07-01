@@ -33,7 +33,7 @@
 ### 2.1 Function component
 <p align="justify">É utilizado em toda a interface, no momento em que cada página é composta por um conjunto de componentes organizados na tela.</p>
 
-``` 
+```js 
 class Navbar extends Component {
     render() {
       return (
@@ -60,7 +60,7 @@ class Navbar extends Component {
 ### 2.2 Render Prop
 <p align="justify">É usado em alguns arquivos gerados pelo próprio React, tem como intenção compartilhar código entre componentes React passando uma prop cujo valor é uma função.</p>
 
-``` 
+```js 
 <Route path="/perfil" exact strict render={
             ()=>{
             return (
@@ -77,7 +77,7 @@ class Navbar extends Component {
 ### 2.3 Proxy Component
 <p align="justify">Geralmente está atrelado a botões, já que consiste em criar componentes que sejam capazes de redirecionar para outra área da aplicação. Por ser um componente pode ser reaproveitado.</p>
 
-```
+```js
 <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
             <ul class="right hide-on-med-and-down">
                 <li><a href="/precadastro">Pré-cadastro</a></li>
@@ -87,20 +87,18 @@ class Navbar extends Component {
 ### 2.4 Style Component
 <p align="justify">O conceito está atrelado a vincular um componente a um estilo próprio, onde seria definido suas características visuais</p>
 
-```
+```js
 .box1{
     
     background: rgb(172, 166, 166);
     box-shadow: 0px 4px 4px rgba(0.50, 0.50, 0.50, 0.50);
-}
-
 }
 ```
 
 ### 2.5 Layout Component
 <p align="justify">Da mesma forma que o Style Component, ele também padroniza componentes a ele vinculado, porém é visto a questão de layout atrelado a ele, como alinhamento, tamanho e posição</p>
 
-```
+```js
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
@@ -114,7 +112,7 @@ body {
 ### 2.6 Event Switch
 <p align="justify">É utilizado por componentes que manipulam um evento, como executar ações, fazer proxy ou funções. A ideia principal é que não haja a necessidade de ficar repetindo essas ações sempre que há a necessidade de apontar um evento.</p>
 
- ```
+ ```js
      handlechangeMatricula = event => {
       this.setState({
         matricula: event.target.value
@@ -125,7 +123,7 @@ body {
 ### 2.6 Controlled Input
 <p align="justify">Ocorre dentro dos formulários da interface, já que evidencia ao usuário o tipo de entrada que é esperada pela aplicação</p>
 
-```
+```js
 <div class="input-field col s12">
                 <input id="icon_prefix" type="text" class="validate"
                 onChange={this.handlechangeEmail}
