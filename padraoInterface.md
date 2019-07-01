@@ -31,7 +31,7 @@
 ## 2. Padrões
 
 ### 2.1 Function component
-<p align="justify">É utilizado em toda a interface, no momento em que cada página é composta por um conjunto de componentes organizados na tela.</p>
+<p align="justify">Componentes de função são pequenos módulos que são criados com a intenção de facilitar o reaproveitamento de recursos em outras telas feitas nos projetos em React. É utilizado em toda a interface, no momento em que cada página é composta por um conjunto de componentes organizados na tela.</p>
 
 ```js 
 class Navbar extends Component {
@@ -58,7 +58,7 @@ class Navbar extends Component {
 ```
 
 ### 2.2 Render Prop
-<p align="justify">É usado em alguns arquivos gerados pelo próprio React, tem como intenção compartilhar código entre componentes React passando uma prop cujo valor é uma função.</p>
+<p align="justify">É responsável por estabelecer uma condição apra que a página seja renderizada. É usado em alguns arquivos gerados pelo próprio React, tem como intenção compartilhar código entre componentes React passando uma prop cujo valor é uma função.</p>
 
 ```js 
 <Route path="/perfil" exact strict render={
@@ -75,7 +75,7 @@ class Navbar extends Component {
 ```
 
 ### 2.3 Proxy Component
-<p align="justify">Geralmente está atrelado a botões, já que consiste em criar componentes que sejam capazes de redirecionar para outra área da aplicação. Por ser um componente pode ser reaproveitado.</p>
+<p align="justify">Componentes que tem rotas de alteração definidas assim que ocorre uma interação, como um click em cima do mesmo por exemplo, afim de ser redirecionado a outra parte da aplicação. Geralmente está atrelado a botões, já que consiste em criar componentes que sejam capazes de redirecionar para outra área da aplicação. Por ser um componente pode ser reaproveitado.</p>
 
 ```js
 <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
@@ -121,7 +121,7 @@ body {
 ```
 
 ### 2.6 Controlled Input
-<p align="justify">Ocorre dentro dos formulários da interface, já que evidencia ao usuário o tipo de entrada que é esperada pela aplicação</p>
+<p align="justify">São especificações que limitam o tipo de entrada recebida por algum input dentro da aplicação. Ocorre dentro dos formulários da interface, já que evidencia ao usuário o tipo de entrada que é esperada pela aplicação</p>
 
 ```js
 <div class="input-field col s12">
