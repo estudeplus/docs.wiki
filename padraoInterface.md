@@ -58,11 +58,11 @@
 ### 2.6 Event Switch
 <p align="justify">É utilizado por componentes que manipulam um evento, como executar ações, fazer proxy ou funções. A ideia principal é que não haja a necessidade de ficar repetindo essas ações sempre que há a necessidade de apontar um evento.</p>
 
-``` handlechangeMatricula = event => {```
-      ```this.setState({```
-        ```matricula: event.target.value```
-      ```})```
-    ```}```
+ ```handlechangeMatricula = event => {
+      this.setState({
+        matricula: event.target.value
+      })
+    }```
 
 ### 2.6 Controlled Input
 <p align="justify">Ocorre dentro dos formulários da interface, já que evidencia ao usuário o tipo de entrada que é esperada pela aplicação</p>
