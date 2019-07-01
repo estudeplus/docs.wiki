@@ -7,11 +7,7 @@
 # Sumário
 
 [1. Introdução]()<br />
-[2. Posicionamento]()<br />
-[3. Descrição dos Envolvidos e dos Usuários]()<br />
-[4. Visão Geral do Produto]()<br />
-[5. Recursos do Produto]()<br /><br />
-
+[2. Padrões]()<br />
 
 ## 1. Introdução
 
