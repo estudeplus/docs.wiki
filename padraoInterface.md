@@ -7,8 +7,15 @@
 # Sumário
 
 [1. Introdução](https://github.com/estudeplus/docs/wiki/padraoInterface#1-introdu%C3%A7%C3%A3o)<br />
-  [1.1 Finalidade](https://github.com/estudeplus/docs/wiki/padraoInterface#11-finalidade)<br />
+- [1.1 Finalidade](https://github.com/estudeplus/docs/wiki/padraoInterface#11-finalidade)<br />
 [2. Padrões]()<br />
+- [2.1 Function component]()<br />
+- [2.2 Render Prop]()<br />
+- [2.3 Proxy Component]()<br />
+- [2.4 Style Component]()<br />
+- [2.5 Layout Component]()<br />
+- [2.6 Event Switch]()<br />
+- [2.7 Controlled input]()<br />
 
 ## 1. Introdução
 
