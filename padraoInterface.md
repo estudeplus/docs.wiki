@@ -33,7 +33,29 @@
 ### 2.1 Function component
 <p align="justify">É utilizado em toda a interface, no momento em que cada página é composta por um conjunto de componentes organizados na tela.</p>
 
-``` eita ```
+``` 
+class Navbar extends Component {
+    render() {
+      return (
+      <div class="navbar-fixed">
+         <nav>
+            <div class="nav-wrapper nav">
+            <a href="/" class="brand-logo">
+                <img width="255" height="60" src={require('../../img/logo01pequena.png')} alt="logo"></img>
+            </a>
+            <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+            <ul class="right hide-on-med-and-down">
+                <li><a href="/precadastro">Pré-cadastro</a></li>
+                <li><a href="/login">Login</a></li>
+            </ul>
+            </div>
+        </nav>
+      </div>
+    )
+  }
+}
+
+```
 
 ### 2.2 Render Prop
 <p align="justify">É usado em alguns arquivos gerados pelo próprio React, tem como intenção compartilhar código entre componentes React passando uma prop cujo valor é uma função.</p>
