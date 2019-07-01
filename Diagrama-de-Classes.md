@@ -31,5 +31,7 @@ _Versão 0.1 por Matheus Batista em 07/05/2019._
 ![](images/class_api_gateway-v0.png)
 
 ## Extração
+
 _Versão 0.1 por Bruno Rodrigues em 22/05/2019._
-![extracao diagrama de classes](https://i.imgur.com/obin2au.png)
+
+![Extracão - diagrama de classes](https://i.imgur.com/obin2au.png)
