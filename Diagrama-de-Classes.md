@@ -35,3 +35,9 @@ _Versão 0.1 por Matheus Batista em 07/05/2019._
 _Versão 0.1 por Bruno Rodrigues em 22/05/2019._
 
 ![Extracão - diagrama de classes](https://i.imgur.com/obin2au.png)
+
+## Monitoria
+
+_Versão 1.0 por Matheus Batista em 01/07/2019._ 
+
+![](images/class_monitor.png)
