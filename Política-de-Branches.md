@@ -1,5 +1,5 @@
 # Branch workflow
-Para garantir um fluxo de trabalho contínuo e de forma padrozinada possibilitando o rastreamento das funcionalidades desenvolvidas e facilitando a implementação de *pipelines* de integração(CI) e entrega(CD) contínua, será utilizada a estratégia de **Git Flow** com algumas modificações:
+Para garantir um fluxo de trabalho contínuo e de forma padronizada possibilitando o rastreamento das funcionalidades desenvolvidas e facilitando a implementação de *pipelines* de integração(CI) e entrega(CD) contínua, será utilizada a estratégia de **Git Flow** com algumas modificações:
  - Não será utilizada o fluxo de branch para `hotfix`
  - Não será utilizado o fluxo de branch para `release`
 
