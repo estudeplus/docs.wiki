@@ -1,5 +1,9 @@
 ## Diagrama de Perfil
 
+_Versão 2.0 por Victor Gomide e Diego Resende em 01/07/2019._
+
+![](images/diagrama_classe_perfil.jpg)
+
 _Versão 1.0 por Érico Bandeira em 14/04/2019._
 
 ![](https://imgur.com/B8J8iHJ.png)
